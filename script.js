@@ -8,32 +8,32 @@ let sintetizador;
 let letraMaiuscula;
 
 let legendas = {
-    A: "Arch Linux",
-    B: "Barbeiro",
-    C: "Cinturão",
-    D: "Drácula",
-    E: "Espanto",
-    F: "Farofeiros",
-    G: "Gambiarra",
+    A: "Andorinha",
+    B: "Banana",
+    C: "Cachorro",
+    D: "Dinossauro",
+    E: "Esqueleto",
+    F: "Fantasma",
+    G: "Gato",
     H: "Hipopótamo",
-    I: "Impossível",
+    I: "Indio",
     J: "Jumento",
-    K: "Karaoke",
+    K: "Kombi",
     L: "Lhama",
     M: "Macaco",
-    N: "Nariz",
+    N: "Newton",
     O: "Ovo",
     P: "Pato",
     Q: "Queijo",
-    R: "Ronco",
+    R: "Robô",
     S: "Sapo",
-    T: "Tatu",
+    T: "Tartaruga",
     U: "Urubu",
     V: "Veado",
-    W: "Whinderson",
-    X: "Xuxa",
+    W: "Wafer",
+    X: "Xaropinho",
     Y: "Yoda",
-    Z: "Zé bonitinho"
+    Z: "Zebra"
 };
 
 document.addEventListener("keydown", function (event) {
